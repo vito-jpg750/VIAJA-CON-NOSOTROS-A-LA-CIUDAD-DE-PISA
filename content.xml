@@ -1,0 +1,1986 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>VAMOS A VIAJAR A LA CIUDAD DE PISA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>en</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796590644359</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>BIENVENIDOS A LA CIUDAD DE PISA ( Italia)</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>BIENVENIDOS A LA CIUDAD DE PISA ( Italia)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>New page</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>BIENVENIDOS A LA CIUDAD DE PISA ( Italia)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mxane5d2-yaygkwlxa</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mxane5d2-yaygkwlxa</odeBlockId>
+          <odeIdeviceId>idevice-1796489380260-n416hz5aa</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; padding: 1.5rem; background: #fff; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+<h2 style="color: #2c3e50; margin-top: 0;">Bienvenidos a Pisa</h2>
+<p style="margin-bottom: 0;">Pisa es una ciudad italiana de la región de la Toscana, atravesada por el río Arno. Aunque es mundialmente conocida por su famosa torre inclinada, la ciudad posee un inmenso legado artístico, científico y universitario.</p>
+</div>
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; padding: 1.5rem; background: #fff; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+<figure style="margin: 1rem 0 0 0; text-align: center;"><img src="{{context_path}}/content/resources/pisa-italia.jpg" width="677" height="451" alt=""><br>
+<figcaption style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;"><br></figcaption>
+</figure>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Download .elpx file</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxanp8od-n49wwcaml</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿ DONDE SE ENCUENTRA?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿ DONDE SE ENCUENTRA?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿ Donde se encuentra?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¿ DONDE SE ENCUENTRA?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxanp8od-n49wwcaml</odePageId>
+      <odeBlockId>block-mxanwmil-4chlbdx24</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxanp8od-n49wwcaml</odePageId>
+          <odeBlockId>block-mxanwmil-4chlbdx24</odeBlockId>
+          <odeIdeviceId>idevice-1796490242301-iouuuztrh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La ciudad de Pisa está situada en el centro-norte de Italia, dentro de la región de la Toscana, muy cerca de la costa del mar de Liguria y atravesada por el río Arno. Su conjunto monumental principal, la Piazza dei Miracoli (donde se encuentran la Torre Inclinada, la Catedral, el Baptisterio y el Camposanto), se ubica en el extremo noroeste de su casco histórico, en Piazza del Duomo, 56126 Pisa, Italia.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-12-05 180618.png" width="521" height="237" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796490242301-iouuuztrh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La ciudad de Pisa está situada en el centro-norte de Italia, dentro de la región de la Toscana, muy cerca de la costa del mar de Liguria y atravesada por el río Arno. Su conjunto monumental principal, la Piazza dei Miracoli (donde se encuentran la Torre Inclinada, la Catedral, el Baptisterio y el Camposanto), se ubica en el extremo noroeste de su casco histórico, en Piazza del Duomo, 56126 Pisa, Italia.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-12-05 180618.png\" width=\"521\" height=\"237\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc74hfj-kpzwm7d92</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>MONUMENTOS IMPRESCINDIBLES</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MONUMENTOS IMPRESCINDIBLES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MONUMENTOS IMPRESCINDIBLES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MONUMENTOS IMPRESCINDIBLES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc74hfj-kpzwm7d92</odePageId>
+      <odeBlockId>block-mxc74l0f-ix8qag0bo</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc74hfj-kpzwm7d92</odePageId>
+          <odeBlockId>block-mxc74l0f-ix8qag0bo</odeBlockId>
+          <odeIdeviceId>idevice-1796582992478-huxwxht0m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/tower-of-pisa-jpg.jpeg" width="334" height="223" alt="" style="float: left;" />         <img src="{{context_path}}/content/resources/BATISTERIO.jpg" width="245" height="197" alt="" />     <img src="{{context_path}}/content/resources/cAMPOSANTO.jpg" width="298" height="239" alt="" />                </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796582992478-huxwxht0m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/tower-of-pisa-jpg.jpeg\" width=\"334\" height=\"223\" alt=\"\" style=\"float: left;\" />         <img src=\"{{context_path}}/content/resources/BATISTERIO.jpg\" width=\"245\" height=\"197\" alt=\"\" />     <img src=\"{{context_path}}/content/resources/cAMPOSANTO.jpg\" width=\"298\" height=\"239\" alt=\"\" />                </p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc7bv8n-0tu23un6h</odePageId>
+  <odeParentPageId>page-mxc74hfj-kpzwm7d92</odeParentPageId>
+  <pageName>La Torre Inclinada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>La Torre Inclinada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>La Torre Inclinada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>La Torre Inclinada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc7bv8n-0tu23un6h</odePageId>
+      <odeBlockId>block-mxc7ctpz-35d83lbsb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc7bv8n-0tu23un6h</odePageId>
+          <odeBlockId>block-mxc7ctpz-35d83lbsb</odeBlockId>
+          <odeIdeviceId>idevice-1796583377014-2cv8vatp2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+<h2>La Torre Inclinada de Pisa (Torre Pendente)</h2>
+<p>La <strong>Torre de Pisa</strong> es el campanario de la catedral de la ciudad y uno de los monumentos más reconocibles del mundo. Construida en mármol blanco, destaca por su famosa inclinación hacia el sur, provocada por el suelo pantanoso e inestable sobre el que se asienta.</p>
+<ul>
+<li><strong style="background-color: #f4f7f6;">Inicio de construcción:</strong><span style="background-color: #f4f7f6;"> 9 de agosto de 1173.</span></li>
+<li><strong style="background-color: #f4f7f6;">Finalización:</strong><span style="background-color: #f4f7f6;"> Siglo XIV (1372), tras casi 200 años de interrupciones.</span></li>
+<li><strong style="background-color: #f4f7f6;">Altura:</strong><span style="background-color: #f4f7f6;"> 55,86 metros en el lado más bajo y 56,67 metros en el más alto.</span></li>
+<li><strong style="background-color: #f4f7f6;">Escalones:</strong><span style="background-color: #f4f7f6;"> 294 escalones (296 en el lado norte) en una escalera de caracol interior.</span></li>
+<li><strong style="background-color: #f4f7f6;">Inclinación actual:</strong><span style="background-color: #f4f7f6;"> Aproximadamente 3,97 grados respecto a la vertical.</span></li>
+<li><strong style="background-color: #f4f7f6;">Peso estimado:</strong><span style="background-color: #f4f7f6;"> 14.500 toneladas.</span><span style="background-color: #f4f7f6;"></span><span style="background-color: #f4f7f6;"></span></li>
+</ul>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796583377014-2cv8vatp2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n<h2>La Torre Inclinada de Pisa (Torre Pendente)</h2>\n<p>La <strong>Torre de Pisa</strong> es el campanario de la catedral de la ciudad y uno de los monumentos más reconocibles del mundo. Construida en mármol blanco, destaca por su famosa inclinación hacia el sur, provocada por el suelo pantanoso e inestable sobre el que se asienta.</p>\n<ul>\n<li><strong style=\"background-color: #f4f7f6;\">Inicio de construcción:</strong><span style=\"background-color: #f4f7f6;\"> 9 de agosto de 1173.</span></li>\n<li><strong style=\"background-color: #f4f7f6;\">Finalización:</strong><span style=\"background-color: #f4f7f6;\"> Siglo XIV (1372), tras casi 200 años de interrupciones.</span></li>\n<li><strong style=\"background-color: #f4f7f6;\">Altura:</strong><span style=\"background-color: #f4f7f6;\"> 55,86 metros en el lado más bajo y 56,67 metros en el más alto.</span></li>\n<li><strong style=\"background-color: #f4f7f6;\">Escalones:</strong><span style=\"background-color: #f4f7f6;\"> 294 escalones (296 en el lado norte) en una escalera de caracol interior.</span></li>\n<li><strong style=\"background-color: #f4f7f6;\">Inclinación actual:</strong><span style=\"background-color: #f4f7f6;\"> Aproximadamente 3,97 grados respecto a la vertical.</span></li>\n<li><strong style=\"background-color: #f4f7f6;\">Peso estimado:</strong><span style=\"background-color: #f4f7f6;\"> 14.500 toneladas.</span><span style=\"background-color: #f4f7f6;\"></span><span style=\"background-color: #f4f7f6;\"></span></li>\n</ul>\n</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc7eb6v-3wtco5u0b</odePageId>
+  <odeParentPageId>page-mxc7bv8n-0tu23un6h</odeParentPageId>
+  <pageName>Curiosidades</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc7eb6v-3wtco5u0b</odePageId>
+      <odeBlockId>block-mxc7eeqn-aqeredofw</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc7eb6v-3wtco5u0b</odePageId>
+          <odeBlockId>block-mxc7eeqn-aqeredofw</odeBlockId>
+          <odeIdeviceId>idevice-1796583450910-iuu4ou29f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿ Por que cedió y no se cayó?</p>
+<p>El problema comenzó apenas cinco años después de iniciar las obras, cuando se construía el tercer piso. Los cimientos, de apenas <strong>3 metros de profundidad</strong>, cedieron sobre un subsuelo compuesto de arcilla, arena y sedimentos marinos.</p>
+<p>Los arquitectos intentaron compensar el desnivel construyendo los pisos superiores ligeramente más altos en el lado hundido, lo que le da a la torre una sutil forma curva. Entre 1990 y 2001 se realizó una importante obra de ingeniería que extrajo tierra bajo el lado norte, estabilizando el monumento para los próximos siglos.</p>
+<div style="background-color: #fffaf0; border: 1px solid #ed8936; padding: 15px; margin-top: 20px; border-radius: 5px;"><strong>💡 ¿Sabías que...? </strong>Según la tradición, el científico pisano <strong>Galileo Galilei</strong> dejó caer dos bolas de cañón de diferente masa desde lo alto de esta torre para demostrar que la velocidad de caída de los cuerpos es independiente de su peso.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796583450910-iuu4ou29f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿ Por que cedió y no se cayó?</p>\n<p>El problema comenzó apenas cinco años después de iniciar las obras, cuando se construía el tercer piso. Los cimientos, de apenas <strong>3 metros de profundidad</strong>, cedieron sobre un subsuelo compuesto de arcilla, arena y sedimentos marinos.</p>\n<p>Los arquitectos intentaron compensar el desnivel construyendo los pisos superiores ligeramente más altos en el lado hundido, lo que le da a la torre una sutil forma curva. Entre 1990 y 2001 se realizó una importante obra de ingeniería que extrajo tierra bajo el lado norte, estabilizando el monumento para los próximos siglos.</p>\n<div style=\"background-color: #fffaf0; border: 1px solid #ed8936; padding: 15px; margin-top: 20px; border-radius: 5px;\"><strong>💡 ¿Sabías que...? </strong>Según la tradición, el científico pisano <strong>Galileo Galilei</strong> dejó caer dos bolas de cañón de diferente masa desde lo alto de esta torre para demostrar que la velocidad de caída de los cuerpos es independiente de su peso.</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc7hnjj-0exzar92m</odePageId>
+  <odeParentPageId>page-mxc74hfj-kpzwm7d92</odeParentPageId>
+  <pageName>El Duomo y el Baptisterio</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Duomo y el Baptisterio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Duomo y el Baptisterio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>El Duomo y el Baptisterio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc7hnjj-0exzar92m</odePageId>
+      <odeBlockId>block-mxc7i2cz-2ofp2d0wj</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc7hnjj-0exzar92m</odePageId>
+          <odeBlockId>block-mxc7i2cz-2ofp2d0wj</odeBlockId>
+          <odeIdeviceId>idevice-1796583621490-znz5z9zif</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+<h2>El Duomo y el Baptisterio de San Juan</h2>
+<p>Más allá de la famosa torre, el corazón religioso y artístico de la <em>Piazza dei Miracoli</em> lo forman su majestuosa catedral y el baptisterio redondo más grande de toda Italia, obras maestras del <strong>estilo románico pisano</strong>.</p>
+<ul>
+<li><strong>La Catedral de Santa Maria Asunta ( El Duomo)</strong> Iniciada en <strong style="background-color: #f8f9fa;">1063</strong><span style="background-color: #f8f9fa;"> por el arquitecto Buscheto, fue financiada con el botín obtenido por la flota pisana tras derrotar a los sarracenos en Palermo. Representa el máximo esplendor de Pisa como República Marítima. </span>Construida en mármol gris y blanco, destaca por sus cuatro órdenes de galerías abiertas (logias) con columnas y arcos ciegos. De planta de cruz latina con cinco naves, alberga un impresionante techo artesonado dorado, mosaicos bizantinos en el ábside y el famoso <strong style="background-color: #f8f9fa;">púlpito esculpido por Giovanni Pisano</strong><span style="background-color: #f8f9fa;"> (1302-1310). </span>Situada frente a la Torre, conserva sus originales hojas de bronce del siglo XII con escenas de la vida de Cristo.</li>
+<li><strong>El Baptisterio de San Juan. </strong>Situado justo frente a la fachada principal del Duomo, su construcción comenzó en <strong style="background-color: #f8f9fa;">1152</strong><span style="background-color: #f8f9fa;"> bajo la dirección de Diotisalvi y fue completada en el siglo XIV por Nicola y Giovanni Pisano.</span> Con casi 55 metros de altura y más de 107 metros de circunferencia, es el <strong style="background-color: #f8f9fa;">baptisterio más grande de Italia</strong><span style="background-color: #f8f9fa;">. </span>Su parte inferior es de estilo románico pisano (arcos de medio punto), mientras que la parte superior y su cúpula muestran una clara transición al estilo gótico. Destaca por su sobriedad, presidido por la pila bautismal octogonal de mármol y otro magnífico púlpito tallado por Nicola Pisano.</li>
+</ul>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796583621490-znz5z9zif","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n<h2>El Duomo y el Baptisterio de San Juan</h2>\n<p>Más allá de la famosa torre, el corazón religioso y artístico de la <em>Piazza dei Miracoli</em> lo forman su majestuosa catedral y el baptisterio redondo más grande de toda Italia, obras maestras del <strong>estilo románico pisano</strong>.</p>\n<ul>\n<li><strong>La Catedral de Santa Maria Asunta ( El Duomo)</strong> Iniciada en <strong style=\"background-color: #f8f9fa;\">1063</strong><span style=\"background-color: #f8f9fa;\"> por el arquitecto Buscheto, fue financiada con el botín obtenido por la flota pisana tras derrotar a los sarracenos en Palermo. Representa el máximo esplendor de Pisa como República Marítima. </span>Construida en mármol gris y blanco, destaca por sus cuatro órdenes de galerías abiertas (logias) con columnas y arcos ciegos. De planta de cruz latina con cinco naves, alberga un impresionante techo artesonado dorado, mosaicos bizantinos en el ábside y el famoso <strong style=\"background-color: #f8f9fa;\">púlpito esculpido por Giovanni Pisano</strong><span style=\"background-color: #f8f9fa;\"> (1302-1310). </span>Situada frente a la Torre, conserva sus originales hojas de bronce del siglo XII con escenas de la vida de Cristo.</li>\n<li><strong>El Baptisterio de San Juan. </strong>Situado justo frente a la fachada principal del Duomo, su construcción comenzó en <strong style=\"background-color: #f8f9fa;\">1152</strong><span style=\"background-color: #f8f9fa;\"> bajo la dirección de Diotisalvi y fue completada en el siglo XIV por Nicola y Giovanni Pisano.</span> Con casi 55 metros de altura y más de 107 metros de circunferencia, es el <strong style=\"background-color: #f8f9fa;\">baptisterio más grande de Italia</strong><span style=\"background-color: #f8f9fa;\">. </span>Su parte inferior es de estilo románico pisano (arcos de medio punto), mientras que la parte superior y su cúpula muestran una clara transición al estilo gótico. Destaca por su sobriedad, presidido por la pila bautismal octogonal de mármol y otro magnífico púlpito tallado por Nicola Pisano.</li>\n</ul>\n</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc7oum7-d4vza3aby</odePageId>
+  <odeParentPageId>page-mxc7hnjj-0exzar92m</odeParentPageId>
+  <pageName>Curiosidades</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc7oum7-d4vza3aby</odePageId>
+      <odeBlockId>block-mxc7owd3-wmn8662e3</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc7oum7-d4vza3aby</odePageId>
+          <odeBlockId>block-mxc7owd3-wmn8662e3</odeBlockId>
+          <odeIdeviceId>idevice-1796583940311-j9n5c0tpg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <!-- DESPLEGABLES INTERACTIVOS -->
+<h3></h3>
+<details style="background-color: #edf2f7; padding: 12px; margin-bottom: 10px; border-radius: 5px; cursor: pointer;">
+<summary style="font-weight: bold; color: #1a202c;">🔊 El secreto acústico del Baptisterio (Haz clic para desplegar)</summary>
+<p style="margin-top: 10px; margin-bottom: 0;">Gracias a su doble cúpula (una interior piramidal y otra exterior semiesférica), el Baptisterio funciona como una gigantesca caja de resonancia. Cada 30 minutos, un vigilante emite unas notas musicales en el centro del edificio y el eco prolonga el sonido formando un acorde perfecto que dura varios segundos.</p>
+</details><details style="background-color: #edf2f7; padding: 12px; margin-bottom: 10px; border-radius: 5px; cursor: pointer;">
+<summary style="font-weight: bold; color: #1a202c;">🕯️ La lámpara de Galileo en el Duomo (Haz clic para desplegar)</summary>
+<p style="margin-top: 10px; margin-bottom: 0;">En la nave central de la catedral cuelga una gran lámpara de bronce conocida como la <em>Lámpara de Galileo</em>. Cuenta la leyenda que observar su oscilación inspiró a un joven Galileo Galilei a formular la ley del isocronismo del péndulo, base para medir el tiempo.</p>
+</details>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796583940311-j9n5c0tpg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<!-- DESPLEGABLES INTERACTIVOS -->\n<h3></h3>\n<details style=\"background-color: #edf2f7; padding: 12px; margin-bottom: 10px; border-radius: 5px; cursor: pointer;\">\n<summary style=\"font-weight: bold; color: #1a202c;\">🔊 El secreto acústico del Baptisterio (Haz clic para desplegar)</summary>\n<p style=\"margin-top: 10px; margin-bottom: 0;\">Gracias a su doble cúpula (una interior piramidal y otra exterior semiesférica), el Baptisterio funciona como una gigantesca caja de resonancia. Cada 30 minutos, un vigilante emite unas notas musicales en el centro del edificio y el eco prolonga el sonido formando un acorde perfecto que dura varios segundos.</p>\n</details><details style=\"background-color: #edf2f7; padding: 12px; margin-bottom: 10px; border-radius: 5px; cursor: pointer;\">\n<summary style=\"font-weight: bold; color: #1a202c;\">🕯️ La lámpara de Galileo en el Duomo (Haz clic para desplegar)</summary>\n<p style=\"margin-top: 10px; margin-bottom: 0;\">En la nave central de la catedral cuelga una gran lámpara de bronce conocida como la <em>Lámpara de Galileo</em>. Cuenta la leyenda que observar su oscilación inspiró a un joven Galileo Galilei a formular la ley del isocronismo del péndulo, base para medir el tiempo.</p>\n</details>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc7szbz-owg4ljf0v</odePageId>
+  <odeParentPageId>page-mxc74hfj-kpzwm7d92</odeParentPageId>
+  <pageName>El Camposanto Monumental</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Camposanto Monumental</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Camposanto Monumental</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>El Camposanto Monumental</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc7szbz-owg4ljf0v</odePageId>
+      <odeBlockId>block-mxc7t1z3-gle3kshw5</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc7szbz-owg4ljf0v</odePageId>
+          <odeBlockId>block-mxc7t1z3-gle3kshw5</odeBlockId>
+          <odeIdeviceId>idevice-1796584134207-qusjk2i4j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+<h2>El Camposanto Monumental (Camposanto Vecchio)</h2>
+<p>Situado en el extremo norte de la <em>Piazza dei Miracoli</em>, el <strong>Camposanto Monumental</strong> es un majestuoso claustro de mármol blanco construido a partir de <strong>1277</strong> por el arquitecto Giovanni di Simone para albergar las sepulturas dispersas alrededor de la catedral.Su exterior presenta una sobria pared de mármol con 43 arcos ciegos, mientras que el interior se abre a un patio central rodeado de elegantes ventanales con tracería gótica. <span style="background-color: #f8f9fa;">En sus galerías se conserva una valiosa colección de sarcófagos de época romana reutilizados en la Edad Media por las familias nobles pisanas. </span><span style="background-color: #f8f9fa;">Sus muros estuvieron cubiertos por más de 2.000 m² de frescos de los siglos XIV y XV, entre los que destaca el célebre </span><em style="background-color: #f8f9fa;">Triunfo de la Muerte</em><span style="background-color: #f8f9fa;"> de Buonamico Buffalmacco.</span></p>
+<!-- LEYENDA DE TIERRA SANTA -->
+<div style="background-color: #faf5ff; border: 1px solid #d6bcfa; padding: 15px; margin: 20px 0; border-radius: 5px;">
+<h4 style="margin-top: 0; color: #553c9a;">⛵ La leyenda de la Tierra Santa</h4>
+<p style="margin-bottom: 0;">Su nombre ("Campo Santo") proviene de la tradición que afirma que el arzobispo Ubaldo Lanfranchi trajo en sus barcos <strong>tierra del Monte Gólgota (Jerusalén)</strong> durante la Tercera Cruzada en el siglo XII. Según la creencia popular, los cuerpos enterrados en esta tierra sagrada se descomponían en apenas 24 horas.</p>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796584134207-qusjk2i4j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n<h2>El Camposanto Monumental (Camposanto Vecchio)</h2>\n<p>Situado en el extremo norte de la <em>Piazza dei Miracoli</em>, el <strong>Camposanto Monumental</strong> es un majestuoso claustro de mármol blanco construido a partir de <strong>1277</strong> por el arquitecto Giovanni di Simone para albergar las sepulturas dispersas alrededor de la catedral.Su exterior presenta una sobria pared de mármol con 43 arcos ciegos, mientras que el interior se abre a un patio central rodeado de elegantes ventanales con tracería gótica. <span style=\"background-color: #f8f9fa;\">En sus galerías se conserva una valiosa colección de sarcófagos de época romana reutilizados en la Edad Media por las familias nobles pisanas. </span><span style=\"background-color: #f8f9fa;\">Sus muros estuvieron cubiertos por más de 2.000 m² de frescos de los siglos XIV y XV, entre los que destaca el célebre </span><em style=\"background-color: #f8f9fa;\">Triunfo de la Muerte</em><span style=\"background-color: #f8f9fa;\"> de Buonamico Buffalmacco.</span></p>\n<!-- LEYENDA DE TIERRA SANTA -->\n<div style=\"background-color: #faf5ff; border: 1px solid #d6bcfa; padding: 15px; margin: 20px 0; border-radius: 5px;\">\n<h4 style=\"margin-top: 0; color: #553c9a;\">⛵ La leyenda de la Tierra Santa</h4>\n<p style=\"margin-bottom: 0;\">Su nombre (\"Campo Santo\") proviene de la tradición que afirma que el arzobispo Ubaldo Lanfranchi trajo en sus barcos <strong>tierra del Monte Gólgota (Jerusalén)</strong> durante la Tercera Cruzada en el siglo XII. Según la creencia popular, los cuerpos enterrados en esta tierra sagrada se descomponían en apenas 24 horas.</p>\n</div>\n</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc7vgtb-w1u1lz6sf</odePageId>
+  <odeParentPageId>page-mxc7szbz-owg4ljf0v</odeParentPageId>
+  <pageName>Curiosidades</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc7vgtb-w1u1lz6sf</odePageId>
+      <odeBlockId>block-mxc7viv3-85sx9kp5p</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc7vgtb-w1u1lz6sf</odePageId>
+          <odeBlockId>block-mxc7viv3-85sx9kp5p</odeBlockId>
+          <odeIdeviceId>idevice-1796584249407-fcycwkzpz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <!-- DESPLEGABLE INTERACTIVO --><details style="background-color: #edf2f7; padding: 12px; margin-bottom: 10px; border-radius: 5px; cursor: pointer;">
+<summary style="font-weight: bold; color: #1a202c;">🔥 El incendio de 1944 y el rescate de las sinopias (Haz clic para desplegar)</summary>
+<p style="margin-top: 10px; margin-bottom: 0;">El 27 de julio de 1944, durante la Segunda Guerra Mundial, un bombardeo incendió la cubierta de plomo del Camposanto, derritiendo el metal sobre los frescos y dañándolos gravemente. Gracias a una técnica innovadora de restauración llamada <em>strappo</em> (arranque), se lograron salvar las pinturas y descubrir debajo los dibujos preparatorios originales del artista (conocidos como <strong>sinopias</strong>), que hoy se exhiben en el Museo delle Sinopie frente al recinto.</p>
+</details>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796584249407-fcycwkzpz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<!-- DESPLEGABLE INTERACTIVO --><details style=\"background-color: #edf2f7; padding: 12px; margin-bottom: 10px; border-radius: 5px; cursor: pointer;\">\n<summary style=\"font-weight: bold; color: #1a202c;\">🔥 El incendio de 1944 y el rescate de las sinopias (Haz clic para desplegar)</summary>\n<p style=\"margin-top: 10px; margin-bottom: 0;\">El 27 de julio de 1944, durante la Segunda Guerra Mundial, un bombardeo incendió la cubierta de plomo del Camposanto, derritiendo el metal sobre los frescos y dañándolos gravemente. Gracias a una técnica innovadora de restauración llamada <em>strappo</em> (arranque), se lograron salvar las pinturas y descubrir debajo los dibujos preparatorios originales del artista (conocidos como <strong>sinopias</strong>), que hoy se exhiben en el Museo delle Sinopie frente al recinto.</p>\n</details>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc81bkf-xirf5zhb5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>MAS ALLA DE LA PIAZZA DEI MIRACOLI</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MAS ALLA DE LA PIAZZA DEI MIRACOLI</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MAS ALLA DE LA PIAZZA DEI MIRACOLI</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MAS ALLA DE LA PIAZZA DEI MIRACOLI</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc81bkf-xirf5zhb5</odePageId>
+      <odeBlockId>block-mxc81ewo-voaltonpc</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc81bkf-xirf5zhb5</odePageId>
+          <odeBlockId>block-mxc81ewo-voaltonpc</odeBlockId>
+          <odeIdeviceId>idevice-1796584524216-57lax0oqs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+<h2>Más allá de la Piazza dei Miracoli</h2>
+<p>Aunque la mayoría de los turistas limitan su visita a la Torre Inclinada, Pisa es una ciudad universitaria vibrante con un centro histórico lleno de palacios renacentistas, plazas monumentales y arte contemporáneo a orillas del río Arno.</p>
+<p><img src="{{context_path}}/content/resources/tutto.jpg" width="292" height="292" alt="" />              <img src="{{context_path}}/content/resources/arno.jpg" width="363" height="292" alt="" />                 <img src="{{context_path}}/content/resources/Caballeros.jpg" width="369" height="295" alt="" /></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796584524216-57lax0oqs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n<h2>Más allá de la Piazza dei Miracoli</h2>\n<p>Aunque la mayoría de los turistas limitan su visita a la Torre Inclinada, Pisa es una ciudad universitaria vibrante con un centro histórico lleno de palacios renacentistas, plazas monumentales y arte contemporáneo a orillas del río Arno.</p>\n<p><img src=\"{{context_path}}/content/resources/tutto.jpg\" width=\"292\" height=\"292\" alt=\"\" />              <img src=\"{{context_path}}/content/resources/arno.jpg\" width=\"363\" height=\"292\" alt=\"\" />                 <img src=\"{{context_path}}/content/resources/Caballeros.jpg\" width=\"369\" height=\"295\" alt=\"\" /></p>\n</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc84gow-lxsg8war3</odePageId>
+  <odeParentPageId>page-mxc81bkf-xirf5zhb5</odeParentPageId>
+  <pageName>Piazza dei Cavalieri ( Plaza de los Caballeros)</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Piazza dei Cavalieri ( Plaza de los Caballeros)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Piazza dei Cavalieri ( Plaza de los Caballeros)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Piazza dei Cavalieri ( Plaza de los Caballeros)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc84gow-lxsg8war3</odePageId>
+      <odeBlockId>block-mxc84i48-qze14dr6e</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc84gow-lxsg8war3</odePageId>
+          <odeBlockId>block-mxc84i48-qze14dr6e</odeBlockId>
+          <odeIdeviceId>idevice-1796584668343-e2uoy041o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="background-color: #f8f9fa;">Fue el antiguo centro político de la Pisa medieval y, en el siglo XVI, Cosme I de Médici la transformó en el cuartel general de la </span><strong style="background-color: #f8f9fa;">Orden de los Caballeros de San Esteban</strong><span style="background-color: #f8f9fa;">.</span></p>
+<ul>
+<li><strong style="background-color: #f8f9fa;">Palazzo della Carovana:</strong><span style="background-color: #f8f9fa;"> Destaca por su impresionante fachada esgrafiada diseñada por Giorgio Vasari. Hoy es la sede de la prestigiosa </span><em style="background-color: #f8f9fa;">Scuola Normale Superiore</em><span style="background-color: #f8f9fa;">, fundada por Napoleón en 1810.</span></li>
+<li><strong style="background-color: #f8f9fa;">Palazzo dell'Orologio:</strong><span style="background-color: #f8f9fa;"> Famoso por incorporar la antigua </span><em style="background-color: #f8f9fa;">Torre della Muda</em><span style="background-color: #f8f9fa;">, donde murió encerrado el conde Ugolino della Gherardesca, personaje inmortalizado por Dante Alighieri en la </span><em style="background-color: #f8f9fa;">Divina Comedia</em><span style="background-color: #f8f9fa;">.</span></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796584668343-e2uoy041o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"background-color: #f8f9fa;\">Fue el antiguo centro político de la Pisa medieval y, en el siglo XVI, Cosme I de Médici la transformó en el cuartel general de la </span><strong style=\"background-color: #f8f9fa;\">Orden de los Caballeros de San Esteban</strong><span style=\"background-color: #f8f9fa;\">.</span></p>\n<ul>\n<li><strong style=\"background-color: #f8f9fa;\">Palazzo della Carovana:</strong><span style=\"background-color: #f8f9fa;\"> Destaca por su impresionante fachada esgrafiada diseñada por Giorgio Vasari. Hoy es la sede de la prestigiosa </span><em style=\"background-color: #f8f9fa;\">Scuola Normale Superiore</em><span style=\"background-color: #f8f9fa;\">, fundada por Napoleón en 1810.</span></li>\n<li><strong style=\"background-color: #f8f9fa;\">Palazzo dell'Orologio:</strong><span style=\"background-color: #f8f9fa;\"> Famoso por incorporar la antigua </span><em style=\"background-color: #f8f9fa;\">Torre della Muda</em><span style=\"background-color: #f8f9fa;\">, donde murió encerrado el conde Ugolino della Gherardesca, personaje inmortalizado por Dante Alighieri en la </span><em style=\"background-color: #f8f9fa;\">Divina Comedia</em><span style=\"background-color: #f8f9fa;\">.</span></li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8a9xk-xc4u0tsm4</odePageId>
+  <odeParentPageId>page-mxc81bkf-xirf5zhb5</odeParentPageId>
+  <pageName>Rio Arno</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rio Arno</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rio Arno</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8a9xk-xc4u0tsm4</odePageId>
+      <odeBlockId>block-mxc8abt4-sz7uftneh</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8a9xk-xc4u0tsm4</odePageId>
+          <odeBlockId>block-mxc8abt4-sz7uftneh</odeBlockId>
+          <odeIdeviceId>idevice-1796584940103-ruwdchndw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Los Lungarni y Santa Maria della Spina . </strong><span style="background-color: #f8f9fa;">Las avenidas que bordean el río Arno (conocidas como </span><em style="background-color: #f8f9fa;">Lungarni</em><span style="background-color: #f8f9fa;">) ofrecen uno de los paseos más pintorescos de la Toscana, flanqueadas por palacios nobles de tonos pastel y puentes históricos como el </span><em style="background-color: #f8f9fa;">Ponte di Mezzo</em><span style="background-color: #f8f9fa;">.</span></p>
+<ul>
+<li><strong style="background-color: #f8f9fa;">Iglesia de Santa Maria della Spina:</strong><span style="background-color: #f8f9fa;"> Situada en la orilla sur, esta pequeña joya del </span><strong style="background-color: #f8f9fa;">gótico pisano</strong><span style="background-color: #f8f9fa;"> parece un cofre de mármol esculpido. Su nombre se debe a que custodió una supuesta espina de la corona de Cristo.</span></li>
+<li><strong style="background-color: #f8f9fa;">Borgo Stretto:</strong><span style="background-color: #f8f9fa;"> Muy cerca del río, esta calle comercial con soportales medievales es el lugar ideal para tomar un café o un helado artesanal.</span></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796584940103-ruwdchndw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Los Lungarni y Santa Maria della Spina . </strong><span style=\"background-color: #f8f9fa;\">Las avenidas que bordean el río Arno (conocidas como </span><em style=\"background-color: #f8f9fa;\">Lungarni</em><span style=\"background-color: #f8f9fa;\">) ofrecen uno de los paseos más pintorescos de la Toscana, flanqueadas por palacios nobles de tonos pastel y puentes históricos como el </span><em style=\"background-color: #f8f9fa;\">Ponte di Mezzo</em><span style=\"background-color: #f8f9fa;\">.</span></p>\n<ul>\n<li><strong style=\"background-color: #f8f9fa;\">Iglesia de Santa Maria della Spina:</strong><span style=\"background-color: #f8f9fa;\"> Situada en la orilla sur, esta pequeña joya del </span><strong style=\"background-color: #f8f9fa;\">gótico pisano</strong><span style=\"background-color: #f8f9fa;\"> parece un cofre de mármol esculpido. Su nombre se debe a que custodió una supuesta espina de la corona de Cristo.</span></li>\n<li><strong style=\"background-color: #f8f9fa;\">Borgo Stretto:</strong><span style=\"background-color: #f8f9fa;\"> Muy cerca del río, esta calle comercial con soportales medievales es el lugar ideal para tomar un café o un helado artesanal.</span></li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8dqeg-44blqzapj</odePageId>
+  <odeParentPageId>page-mxc81bkf-xirf5zhb5</odeParentPageId>
+  <pageName>Mural Tuttomondo</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mural Tuttomondo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mural Tuttomondo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Mural Tuttomondo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8dqeg-44blqzapj</odePageId>
+      <odeBlockId>block-mxc8duhs-kjopd9rjq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8dqeg-44blqzapj</odePageId>
+          <odeBlockId>block-mxc8duhs-kjopd9rjq</odeBlockId>
+          <odeIdeviceId>idevice-1796585104287-fbfrwpbyp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>El mural Tuttomondo de Keith Haring . </strong><span style="background-color: #f8f9fa;">Junto a la estación central de trenes (en la pared exterior de la iglesia de Sant'Antonio Abate) se encuentra una de las últimas obras públicas del artista estadounidense </span><strong style="background-color: #f8f9fa;">Keith Haring</strong><span style="background-color: #f8f9fa;">, pintada en junio de 1989.</span><span style="background-color: #f8f9fa;">Con 180 metros cuadrados, sus 30 figuras entrelazadas y llenas de color simbolizan la </span><strong style="background-color: #f8f9fa;">paz y la armonía en el mundo</strong><span style="background-color: #f8f9fa;">.</span><span style="background-color: #f8f9fa;"> Es una de las pocas obras de arte urbano de Haring concebidas desde el inicio para ser permanentes.</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796585104287-fbfrwpbyp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>El mural Tuttomondo de Keith Haring . </strong><span style=\"background-color: #f8f9fa;\">Junto a la estación central de trenes (en la pared exterior de la iglesia de Sant'Antonio Abate) se encuentra una de las últimas obras públicas del artista estadounidense </span><strong style=\"background-color: #f8f9fa;\">Keith Haring</strong><span style=\"background-color: #f8f9fa;\">, pintada en junio de 1989.</span><span style=\"background-color: #f8f9fa;\">Con 180 metros cuadrados, sus 30 figuras entrelazadas y llenas de color simbolizan la </span><strong style=\"background-color: #f8f9fa;\">paz y la armonía en el mundo</strong><span style=\"background-color: #f8f9fa;\">.</span><span style=\"background-color: #f8f9fa;\"> Es una de las pocas obras de arte urbano de Haring concebidas desde el inicio para ser permanentes.</span></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8h7zk-77zpnxn76</odePageId>
+  <odeParentPageId>page-mxc81bkf-xirf5zhb5</odeParentPageId>
+  <pageName>Ruta recomendada</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ruta recomendada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ruta recomendada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Ruta recomendada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8h7zk-77zpnxn76</odePageId>
+      <odeBlockId>block-mxc8hcl4-hwr2rvz7n</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8h7zk-77zpnxn76</odePageId>
+          <odeBlockId>block-mxc8hcl4-hwr2rvz7n</odeBlockId>
+          <odeIdeviceId>idevice-1796585267704-v44tqd76h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <!-- RUTA SUGERIDA -->
+<div style="background-color: #e6fffa; border: 1px solid #81e6d9; padding: 15px; margin-top: 20px; border-radius: 5px;"><strong>🚶 Ruta recomendada a pie (25 minutos):</strong><br />Puedes recorrer todos estos puntos en línea recta bajando desde la <em>Piazza dei Miracoli</em> hacia <em>Piazza dei Cavalieri</em>, cruzando el río por el <em>Ponte di Mezzo</em> y terminando frente al mural <em>Tuttomondo</em> antes de llegar a la estación de tren.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796585267704-v44tqd76h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<!-- RUTA SUGERIDA -->\n<div style=\"background-color: #e6fffa; border: 1px solid #81e6d9; padding: 15px; margin-top: 20px; border-radius: 5px;\"><strong>🚶 Ruta recomendada a pie (25 minutos):</strong><br />Puedes recorrer todos estos puntos en línea recta bajando desde la <em>Piazza dei Miracoli</em> hacia <em>Piazza dei Cavalieri</em>, cruzando el río por el <em>Ponte di Mezzo</em> y terminando frente al mural <em>Tuttomondo</em> antes de llegar a la estación de tren.</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8nl14-zoiwdhy0m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PLANIFICA TU VISITA</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PLANIFICA TU VISITA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PLANIFICA TU VISITA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PLANIFICA TU VISITA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8nl14-zoiwdhy0m</odePageId>
+      <odeBlockId>block-mxc8npfc-yrngljke5</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8nl14-zoiwdhy0m</odePageId>
+          <odeBlockId>block-mxc8npfc-yrngljke5</odeBlockId>
+          <odeIdeviceId>idevice-1796585564280-hpo17lbgo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+<p>Organizar una escapada a Pisa es muy sencillo gracias a su tamaño compacto y sus excelentes conexiones ferroviarias y aéreas con el resto de Italia y Europa.</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796585564280-hpo17lbgo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n<p>Organizar una escapada a Pisa es muy sencillo gracias a su tamaño compacto y sus excelentes conexiones ferroviarias y aéreas con el resto de Italia y Europa.</p>\n</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8saao-j64e26dhr</odePageId>
+  <odeParentPageId>page-mxc8nl14-zoiwdhy0m</odeParentPageId>
+  <pageName>Como llegar y moverse</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Como llegar y moverse</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Como llegar y moverse</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8saao-j64e26dhr</odePageId>
+      <odeBlockId>block-mxc8sfdt-mhkjp1cnn</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8saao-j64e26dhr</odePageId>
+          <odeBlockId>block-mxc8sfdt-mhkjp1cnn</odeBlockId>
+          <odeIdeviceId>idevice-1796585784544-in6bys9lv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #319795; background-color: #f8f9fa;">🚆 </span><strong>Cómo llegar y moverse</strong></p>
+<ul>
+<li><strong style="background-color: #f8f9fa;">En tren:</strong><span style="background-color: #f8f9fa;"> La estación </span><em style="background-color: #f8f9fa;">Pisa Centrale</em><span style="background-color: #f8f9fa;"> conecta con Florencia en apenas 50-60 minutos y con Lucca en 25 minutos. Desde la estación hasta la Torre Inclinada hay un paseo agradable de unos 20-25 minutos cruzando el centro histórico.</span></li>
+<li><span style="background-color: #f8f9fa;"><strong>En avión:</strong><span> El Aeropuerto Internacional Galileo Galilei está a solo 1,5 km del centro. El tren lanzadera automático </span><em>PisaMover</em><span> conecta la terminal con </span><em>Pisa Centrale</em><span> en 5 minutos.</span></span></li>
+<li><strong style="background-color: #f8f9fa;">A pie o en autobús:</strong><span style="background-color: #f8f9fa;"> El centro es totalmente llano y peatonal en muchas zonas. Si prefieres evitar caminar, la línea de autobús urbano </span><strong style="background-color: #f8f9fa;">LAM Rossa</strong><span style="background-color: #f8f9fa;"> une la estación directamente con la </span><em style="background-color: #f8f9fa;">Piazza dei Miracoli</em><span style="background-color: #f8f9fa;">.</span><span style="background-color: #f8f9fa;"></span></li>
+</ul>
+<p><span style="background-color: #f8f9fa;"></span></p>
+<p><span style="background-color: #f8f9fa;"></span></p>
+<p><span style="background-color: #f8f9fa;"><img src="{{context_path}}/content/resources/tren.jpg" width="251" height="201" alt="" style="float: left;" />                              <img src="{{context_path}}/content/resources/autobus.jpg" width="275" height="221" alt="" />               <img src="{{context_path}}/content/resources/avionjpg.jpg" width="272" height="220" alt="" /></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796585784544-in6bys9lv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #319795; background-color: #f8f9fa;\">🚆 </span><strong>Cómo llegar y moverse</strong></p>\n<ul>\n<li><strong style=\"background-color: #f8f9fa;\">En tren:</strong><span style=\"background-color: #f8f9fa;\"> La estación </span><em style=\"background-color: #f8f9fa;\">Pisa Centrale</em><span style=\"background-color: #f8f9fa;\"> conecta con Florencia en apenas 50-60 minutos y con Lucca en 25 minutos. Desde la estación hasta la Torre Inclinada hay un paseo agradable de unos 20-25 minutos cruzando el centro histórico.</span></li>\n<li><span style=\"background-color: #f8f9fa;\"><strong>En avión:</strong><span> El Aeropuerto Internacional Galileo Galilei está a solo 1,5 km del centro. El tren lanzadera automático </span><em>PisaMover</em><span> conecta la terminal con </span><em>Pisa Centrale</em><span> en 5 minutos.</span></span></li>\n<li><strong style=\"background-color: #f8f9fa;\">A pie o en autobús:</strong><span style=\"background-color: #f8f9fa;\"> El centro es totalmente llano y peatonal en muchas zonas. Si prefieres evitar caminar, la línea de autobús urbano </span><strong style=\"background-color: #f8f9fa;\">LAM Rossa</strong><span style=\"background-color: #f8f9fa;\"> une la estación directamente con la </span><em style=\"background-color: #f8f9fa;\">Piazza dei Miracoli</em><span style=\"background-color: #f8f9fa;\">.</span><span style=\"background-color: #f8f9fa;\"></span></li>\n</ul>\n<p><span style=\"background-color: #f8f9fa;\"></span></p>\n<p><span style=\"background-color: #f8f9fa;\"></span></p>\n<p><span style=\"background-color: #f8f9fa;\"><img src=\"{{context_path}}/content/resources/tren.jpg\" width=\"251\" height=\"201\" alt=\"\" style=\"float: left;\" />                              <img src=\"{{context_path}}/content/resources/autobus.jpg\" width=\"275\" height=\"221\" alt=\"\" />               <img src=\"{{context_path}}/content/resources/avionjpg.jpg\" width=\"272\" height=\"220\" alt=\"\" /></span></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8tkp4-1tw0o3kkc</odePageId>
+  <odeParentPageId>page-mxc8nl14-zoiwdhy0m</odeParentPageId>
+  <pageName>Entradas y Horarios</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Entradas y Horarios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Entradas y Horarios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8tkp4-1tw0o3kkc</odePageId>
+      <odeBlockId>block-mxc8tow1-dq8b03iwv</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8tkp4-1tw0o3kkc</odePageId>
+          <odeBlockId>block-mxc8tow1-dq8b03iwv</odeBlockId>
+          <odeIdeviceId>idevice-1796585843520-jkeu0cx7z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <!-- BLOQUE 2: TABLA DE ENTRADAS Y HORARIOS -->
+<h3>🎟️ Entradas y precios </h3>
+<p>El acceso al recinto exterior de la <em>Piazza dei Miracoli</em> es libre y gratuito, pero necesitarás entrada para acceder al interior de los monumentos:</p>
+<table style="width: 70.5754%; border-collapse: collapse; margin: 20px 0px; font-size: 0.95em;">
+<thead>
+<tr style="background-color: #2c7a7b; color: #ffffff; text-align: left;">
+<th style="padding: 12px; border: 1px solid #cbd5e0; width: 35.0207%;">Modalidad de entrada</th>
+<th style="padding: 12px; border: 1px solid #cbd5e0; width: 32.5506%;">Precio aprox.</th>
+<th style="padding: 12px; border: 1px solid #cbd5e0; width: 32.4287%;">Tiempo de visita</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #ffffff;">
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 35.0207%;"><strong>Solo Catedral (Duomo)</strong></td>
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 32.5506%;">Gratuita (requiere pase con hora asignada)</td>
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 32.4287%;">20 - 30 min</td>
+</tr>
+<tr style="background-color: #f7fafc;">
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 35.0207%;"><strong>Torre Inclinada + Catedral</strong></td>
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 32.5506%;">20 €</td>
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 32.4287%;">45 - 60 min</td>
+</tr>
+<tr style="background-color: #ffffff;">
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 35.0207%;"><strong>Pase Completo (Todos los monumentos + Torre)</strong></td>
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 32.5506%;">27 €</td>
+<td style="padding: 10px; border: 1px solid #cbd5e0; width: 32.4287%;">2,5 - 3 horas</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796585843520-jkeu0cx7z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<!-- BLOQUE 2: TABLA DE ENTRADAS Y HORARIOS -->\n<h3>🎟️ Entradas y precios </h3>\n<p>El acceso al recinto exterior de la <em>Piazza dei Miracoli</em> es libre y gratuito, pero necesitarás entrada para acceder al interior de los monumentos:</p>\n<table style=\"width: 70.5754%; border-collapse: collapse; margin: 20px 0px; font-size: 0.95em;\">\n<thead>\n<tr style=\"background-color: #2c7a7b; color: #ffffff; text-align: left;\">\n<th style=\"padding: 12px; border: 1px solid #cbd5e0; width: 35.0207%;\">Modalidad de entrada</th>\n<th style=\"padding: 12px; border: 1px solid #cbd5e0; width: 32.5506%;\">Precio aprox.</th>\n<th style=\"padding: 12px; border: 1px solid #cbd5e0; width: 32.4287%;\">Tiempo de visita</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"background-color: #ffffff;\">\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 35.0207%;\"><strong>Solo Catedral (Duomo)</strong></td>\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 32.5506%;\">Gratuita (requiere pase con hora asignada)</td>\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 32.4287%;\">20 - 30 min</td>\n</tr>\n<tr style=\"background-color: #f7fafc;\">\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 35.0207%;\"><strong>Torre Inclinada + Catedral</strong></td>\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 32.5506%;\">20 €</td>\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 32.4287%;\">45 - 60 min</td>\n</tr>\n<tr style=\"background-color: #ffffff;\">\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 35.0207%;\"><strong>Pase Completo (Todos los monumentos + Torre)</strong></td>\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 32.5506%;\">27 €</td>\n<td style=\"padding: 10px; border: 1px solid #cbd5e0; width: 32.4287%;\">2,5 - 3 horas</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc90334-8q1zokyn7</odePageId>
+  <odeParentPageId>page-mxc8tkp4-1tw0o3kkc</odeParentPageId>
+  <pageName>Consejo Práctico</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejo Práctico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejo Práctico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc90334-8q1zokyn7</odePageId>
+      <odeBlockId>block-mxc905gh-rzhfcs16g</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc90334-8q1zokyn7</odePageId>
+          <odeBlockId>block-mxc905gh-rzhfcs16g</odeBlockId>
+          <odeIdeviceId>idevice-1796586144929-bay1vz0se</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<!-- CONSEJO PRÁCTICO -->
+<div style="background-color: #ebf8ff; border: 1px solid #90cdf4; padding: 15px; margin-top: 20px; border-radius: 5px;"><strong>💡 Consejo importante para subir a la Torre:</strong><br />Por motivos de seguridad y conservación, el acceso a la Torre Inclinada tiene aforo muy limitado por franjas horarias de 15 minutos y no se permite entrar con mochilas o bolsos grandes (deben dejarse gratuitamente en la consigna oficial antes de subir).</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796586144929-bay1vz0se","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<!-- CONSEJO PRÁCTICO -->\n<div style=\"background-color: #ebf8ff; border: 1px solid #90cdf4; padding: 15px; margin-top: 20px; border-radius: 5px;\"><strong>💡 Consejo importante para subir a la Torre:</strong><br />Por motivos de seguridad y conservación, el acceso a la Torre Inclinada tiene aforo muy limitado por franjas horarias de 15 minutos y no se permite entrar con mochilas o bolsos grandes (deben dejarse gratuitamente en la consigna oficial antes de subir).</div>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxc8wiv4-ecufmsudz</odePageId>
+  <odeParentPageId>page-mxc8nl14-zoiwdhy0m</odeParentPageId>
+  <pageName>Gastronomia</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gastronomia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gastronomia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxc8wiv4-ecufmsudz</odePageId>
+      <odeBlockId>block-mxc8wn95-6kuqoxraa</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxc8wiv4-ecufmsudz</odePageId>
+          <odeBlockId>block-mxc8wn95-6kuqoxraa</odeBlockId>
+          <odeIdeviceId>idevice-1796585981368-pe30kr9q3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #dd6b20; background-color: #fffaf0;">🍝 </span><strong>Sabores típicos de Pisa</strong></p>
+<p><span style="background-color: #fffaf0;">No puedes irte de la ciudad sin probar tres especialidades tradicionales:</span></p>
+<ul>
+<li><strong style="background-color: #fffaf0;">Cecina:</strong><span style="background-color: #fffaf0;"> Una fina torta salada horneada elaborada únicamente con harina de garbanzos, agua, aceite de oliva y sal, crujiente por fuera y tierna por dentro.</span></li>
+<li><strong style="background-color: #fffaf0;">Zuppa alla pisana:</strong><span style="background-color: #fffaf0;"> Sopa tradicional campesina preparada con pan duro toscano, alubias blancas, col negra y verduras de temporada.</span></li>
+<li><strong style="background-color: #fffaf0;">Torta co' bischeri:</strong><span style="background-color: #fffaf0;"> Pastel típico relleno de arroz, chocolate negro, piñones, pasas y fruta confitada, rodeado de unos característicos picos de masa en los bordes.</span></li>
+</ul>
+<p><span style="background-color: #fffaf0;"></span></p>
+<p><span style="background-color: #fffaf0;"><img src="{{context_path}}/content/resources/cecina.jpg" width="267" height="212" alt="" />               <img src="{{context_path}}/content/resources/sopa.jpg" width="274" height="219" alt="" />         <img src="{{context_path}}/content/resources/torta.jpg" width="266" height="212" alt="" /></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796585981368-pe30kr9q3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #dd6b20; background-color: #fffaf0;\">🍝 </span><strong>Sabores típicos de Pisa</strong></p>\n<p><span style=\"background-color: #fffaf0;\">No puedes irte de la ciudad sin probar tres especialidades tradicionales:</span></p>\n<ul>\n<li><strong style=\"background-color: #fffaf0;\">Cecina:</strong><span style=\"background-color: #fffaf0;\"> Una fina torta salada horneada elaborada únicamente con harina de garbanzos, agua, aceite de oliva y sal, crujiente por fuera y tierna por dentro.</span></li>\n<li><strong style=\"background-color: #fffaf0;\">Zuppa alla pisana:</strong><span style=\"background-color: #fffaf0;\"> Sopa tradicional campesina preparada con pan duro toscano, alubias blancas, col negra y verduras de temporada.</span></li>\n<li><strong style=\"background-color: #fffaf0;\">Torta co' bischeri:</strong><span style=\"background-color: #fffaf0;\"> Pastel típico relleno de arroz, chocolate negro, piñones, pasas y fruta confitada, rodeado de unos característicos picos de masa en los bordes.</span></li>\n</ul>\n<p><span style=\"background-color: #fffaf0;\"></span></p>\n<p><span style=\"background-color: #fffaf0;\"><img src=\"{{context_path}}/content/resources/cecina.jpg\" width=\"267\" height=\"212\" alt=\"\" />               <img src=\"{{context_path}}/content/resources/sopa.jpg\" width=\"274\" height=\"219\" alt=\"\" />         <img src=\"{{context_path}}/content/resources/torta.jpg\" width=\"266\" height=\"212\" alt=\"\" /></span></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
